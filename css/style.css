@@ -1,0 +1,27 @@
+@font-face{font-family:Thai;src:url(thai.ttf);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;font:18px/1.85 Thai,Tahoma,sans-serif;color:#233c57;overflow-wrap:anywhere}
+.progress{position:fixed;top:0;height:4px;width:100%;background:#008fdc;transform-origin:left;transform:scaleX(0);z-index:5}
+header{text-align:center;padding:32px 0 0;background:radial-gradient(ellipse at top,#fff,transparent 65%),linear-gradient(#d3f2ff,#e8f6ff 76%,white 76%)}
+.logo{width:146px}
+h1{font-size:clamp(26px,4.1vw,49px);line-height:1.4;margin:24px auto 34px;color:#103668;width:94%;text-wrap:balance}
+h1::first-line{color:#006ac3}
+.art{width:min(94%,1020px);display:block;margin:auto;border-radius:24px;box-shadow:0 16px 36px #0e4f8924}
+.layout{width:min(90%,820px);margin:48px auto}
+.toc{border-block:1px solid #bbdceb;padding:15px 0;margin-bottom:32px}
+summary{cursor:pointer;color:#065fa6;font-weight:bold}
+nav a{display:block;padding:6px 0;font-size:16px}
+a{color:#0064ac}
+.copy>p{font-size:20px}
+section{padding:22px 0;border-bottom:1px solid #d9e8f6}
+h2,h3{line-height:1.48;color:#103668}
+h2{font-size:clamp(24px,3vw,32px);border-left:6px solid #02b6de;padding-left:18px}
+h3{color:#0068af}
+ul{background:#edf9ff;padding:20px 25px 20px 44px;border-radius:16px}
+li{padding:5px}li::marker{color:#048bcf}
+.compare{overflow:auto;border-radius:12px}table{border-collapse:collapse;width:100%;min-width:540px;font-size:16px}td,th{text-align:left;padding:14px;border:1px solid #ceebfa}th{background:#075c9e;color:white}tr:nth-child(odd){background:#eefaff}
+.faq-item{padding:16px 0;border-bottom:1px dashed #afcfed}
+summary h3{display:inline;font-size:19px}
+footer{background:#073664;color:white;text-align:center;padding:40px 5%}footer a{color:#80eaff}
+address{display:flex;justify-content:center;flex-wrap:wrap;font-style:normal;gap:10px 26px;margin-bottom:20px;font-size:16px}
+@media(max-width:600px){address{flex-direction:column}.layout{margin:26px auto}.copy>p{font-size:18px}.logo{width:110px}.art{border-radius:14px}}
